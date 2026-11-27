@@ -1,0 +1,8 @@
+{
+  "name": "Remix MathMaster: Division Practice",
+  "description": "Master grade 3 division with personalized exercises, instant feedback, error tracking, and step-by-step guidance for targeted improvement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
